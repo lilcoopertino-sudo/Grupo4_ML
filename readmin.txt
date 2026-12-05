@@ -1,0 +1,33 @@
+Integrantes
+
+1-José Alberto Duran Martinez Dm-67761-24
+2-Iverson Steven Fernández Flamenco FF-65800-23
+3-Hector David Alfaro Rivas AR-68033-24
+4-German edenilson cotan valdez cv-57730-19
+5-Jonathan Josué García Villatoro GV-66437-24
+
+
+Instrucciones de uso para el programa.
+
+
+## Ejecución del proyecto
+
+Para ejecutar el proyecto, abra la carpeta en Visual Studio Code y siga los siguientes pasos desde la terminal:
+
+**1. Entrenar el modelo**
+
+Ejecute el siguiente comando para iniciar el entrenamiento del modelo:
+
+```
+python entreno_modelo.py
+```
+
+**2. Iniciar la aplicación**
+
+Una vez finalizado el entrenamiento, ejecute el siguiente comando para iniciar la aplicación web:
+
+```
+python -m streamlit run app.py
+```
+
+Al finalizar, Streamlit iniciará el servidor local y proporcionará una dirección URL para acceder a la aplicación desde el navegador.
